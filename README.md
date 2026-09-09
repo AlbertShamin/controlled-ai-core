@@ -37,7 +37,7 @@ The CAIC Standard™ is structured in three layers:
 
 1. **Governance Layer** – autonomy scale (L0–L4), risk classification, lifecycle management, and human accountability (AISO).
 2. **Technical Control Layer** – runtime enforcement via kernel‑level constraints, including a reference eBPF implementation for Linux.
-3. **Operational Security Layer** – continuous behaviour monitoring, fuzzing, adaptive defence, and supply chain integrity.
+3. **Operational Security Layer** – continuous behaviour monitoring, adaptive defence, supply chain integrity, and mandatory coverage of OWASP LLM Top 10 and MITRE ATLAS.
 
 ## Core Concepts
 
@@ -47,21 +47,24 @@ The standard is built around several key mechanisms:
 - **Autonomy Levels (L0–L4)** – explicit limits on AI decision‑making authority.
 - **Policy Engine** – machine‑enforceable rules defining allowed and forbidden actions.
 - **Pre‑ and Post‑Inference Gates** – control points evaluating requests and responses before and after model execution.
-- **AISO (AI System Owner)** – a formally accountable human role responsible for AI system behavior.
+- **AISO (AI System Owner)** – a formally accountable human role responsible for AI system behaviour.
+- **Self‑Attestation** – regular health checks of security components performed by the customer.
+- **Lethal Trifecta** – automatic lowering of autonomy to L2 when untrusted inputs, sensitive data access, and external tools are simultaneously present.
+- **Dynamic Autonomy Ceiling** – automatic step‑down of the autonomy level upon detecting deviations (drift, monitoring failures, etc.).
 - **Kill‑Switch & Incident Control** – mandatory emergency shutdown and incident response mechanisms.
 - **Immutable Audit Logging** – verifiable records of all AI decisions and control actions.
 
 ## Standard Composition
 
-The full version of the standard includes **22 normative protocols**, structured as:
+The full version of the standard includes **26 normative protocols**, structured as:
 
 - **16 Governance protocols** (A1–A15, A5a) – autonomy, policies, testing, audit, roles, lifecycle.
-- **4 Technical Control protocols** (A16–A19) – runtime security, MCP gateway, agent control, RAG security.
-- **3 Operational Security protocols** (A20–A22) – observability, continuous monitoring, supply chain integrity.
+- **6 Technical Control protocols** (A16–A19, A23–A25) – runtime security, MCP gateway, agent control, RAG security, identity & access management, secret & key management, API security.
+- **4 Operational Security protocols** (A20–A22, A26) – observability, continuous monitoring, supply chain integrity, resilience & fault tolerance.
 
 ## Current Status
 
-- **Standard Version:** v2.2 (current)
+- **Standard Version:** v2.5 (current)
 - **Publication Status:** Public summary available; full specification under commercial license
 - **Certification:** Available for licensees upon request
 - **Domain‑specific policies:** Not included in this public summary
@@ -76,7 +79,8 @@ The full version of the standard includes **22 normative protocols**, structured
 
 ## Author
 
-**Albert Shamin**  
+**Albert Shamin**  [LinkedIn](https://www.linkedin.com/in/albertshamin/)
+
 Independent author and maintainer
 
 ## Disclaimer
