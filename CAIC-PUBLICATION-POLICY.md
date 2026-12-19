@@ -4,7 +4,7 @@
 
 This policy defines the process for officially publishing, identifying, and preserving official editions of Controlled AI Core™ (CAIC Standard™).
 
-Its purpose is to ensure the availability of current normative texts and a verifiable history of official publications.
+Its purpose is to ensure the availability of current normative texts and a verifiable history of official publications!
 
 ## 2. Official Public Source
 
