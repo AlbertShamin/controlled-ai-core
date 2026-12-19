@@ -105,4 +105,4 @@ The freedom to apply CAIC requirements does not relieve participants of the need
 
 ## 9. Core Principle
 
-The security of CAIC normative materials must be supported by transparent review of issues, responsible disclosure, preservation of change history, and the ability to independently verify official publications.
+The security of CAIC normative materials must be supported by transparent review of issues, responsible disclosure, preservation of change history, and the ability to independently verify official publications!
