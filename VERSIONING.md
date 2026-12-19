@@ -6,7 +6,7 @@
 
 This document defines the rules for identifying, versioning, and preserving official editions of Controlled AI Core™ (CAIC Standard™), its protocol families, and individual protocols.
 
-Versioning makes it possible to identify a normative unit, its edition, official status, and change history unambiguously.
+Versioning makes it possible to identify a normative unit, its edition, official status, and change history unambiguously!
 
 ## 2. Scope and Versioning Principles
 
