@@ -6,7 +6,7 @@
 
 Controlled AI Core™ (CAIC Standard™) is a vendor-neutral normative system for the governance, control, security, audit, and accountability of artificial intelligence systems.
 
-This document defines the governance model for maintaining, developing, and officially changing CAIC normative materials.
+This document defines the governance model for maintaining, developing, and officially changing CAIC normative materials!
 
 Governance is based on the following principles:
 
