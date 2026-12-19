@@ -1,100 +1,93 @@
 # Controlled AI Core™ (CAIC Standard™)
 
-**PUBLIC SUMMARY** – This is an abbreviated overview of the CAIC Standard™. The full Implementation Specification is available under a commercial license.
+**A normative architecture for the governance, control, audit, and security of AI systems, autonomous systems, and AI agents.**
 
----
+## 1. Purpose
 
-**Controlled AI Core™ (CAIC)** is a normative security standard for autonomous AI systems. It provides an architectural control layer that enforces autonomy limits, human accountability, and immutable audit—turning AI safety from policy promises into measurable, enforceable, and legally‑binding requirements.
+Controlled AI Core™ (CAIC Standard™) is a comprehensive architecture for governing, controlling, securing, and auditing AI systems, autonomous systems, and AI agents throughout their lifecycle. CAIC establishes principles, architectural approaches, and normative requirements defining how governance, authority boundaries, execution control, security, and verification of compliance with established requirements are to be organized.
 
-The CAIC Standard™ defines a practical, auditable, and human‑accountable architecture for deploying AI systems with controlled autonomy, explicit responsibility, and enforceable safety mechanisms.
+CAIC materials address authority boundaries, autonomy governance, authorization and action control, data and infrastructure protection, human oversight, risk management, monitoring, audit, and incident response. They also establish requirements for generating verifiable evidence that prescribed controls have been implemented.
 
-## Purpose
+## 2. What Is CAIC Standard™
 
-As AI systems transition from assistive tools to autonomous and agentic systems, organizations face growing risks related to:
+- A normative system of requirements, not a software solution.
+- Vendor-neutral and not tied to particular AI models, providers, or technology platforms.
+- Applicable to AI systems, autonomous systems, and AI agents of different scales and purposes.
+- Designed to provide human accountability and oversight.
 
-- Loss of human control
-- Undefined responsibility and accountability
-- Regulatory non‑compliance
-- Unsafe or irreversible autonomous actions
+## 3. Goals and Objectives
 
-The CAIC Standard™ addresses these risks by providing a vendor‑neutral governance architecture that makes AI systems controllable, auditable, and legally defensible.
+CAIC Standard™ is intended to provide an integrated approach to governing and controlling AI systems, in which safety, accountability, and controllability are built into system architecture and maintained during operation.
 
-## What CAIC Standard™ Is
+This system of requirements is intended to address the gap between what an AI system is technically capable of doing, what it is authorized to do, and what it actually executes. It provides a common architectural and normative basis for autonomy governance, action control, and verification of compliance with established requirements, regardless of the models, providers, platforms, or infrastructure used.
 
-The CAIC Standard™ is:
+**Key objectives:**
 
-- A governance and control standard, **not a software product**
-- Model‑agnostic and vendor‑independent
-- Designed for enterprise and high‑risk AI systems
-- Focused on **operational control**, not ethics statements or principles
-- Built around human responsibility by design
+- define and separate the authority of AI systems and agents;
+- establish permitted autonomy levels and action constraints;
+- verify permissions before operations are executed;
+- control the use of tools, data, and external resources;
+- preserve human oversight and accountability;
+- provide observability, auditability, and verifiability of actions;
+- provide incident response and recovery mechanisms;
+- verify that established requirements are fulfilled.
 
-**It is not:** a software product, a regulatory framework, or a certification guarantee.
+## 4. Architecture Overview
 
-## Architecture Overview
+The architecture brings together four interrelated domains:
 
-The CAIC Standard™ is structured in three layers:
+- **Governance** — governance, authority, accountability, and risk.
+- **Runtime** — the operating environment of AI systems and interaction among their components.
+- **Enforcement** — implementation of established constraints and permissions.
+- **Audit** — monitoring, audit, and verifiable evidence.
 
-1. **Governance Layer** – autonomy scale (L0–L4), risk classification, lifecycle management, and human accountability (AISO).
-2. **Technical Control Layer** – runtime enforcement via kernel‑level constraints, including a reference eBPF implementation for Linux.
-3. **Operational Security Layer** – continuous behaviour monitoring, adaptive defence, supply chain integrity, and mandatory coverage of OWASP LLM Top 10 and MITRE ATLAS.
+**Capability ≠ Authority ≠ Execution** — the technical ability to perform an action does not imply authority to perform it or permission to execute it.
 
-## Core Concepts
+## 5. Standard Structure & Versions
 
-The standard is built around several key mechanisms:
+**[CAIC-A — Architectural and Governance Protocols](../CAIC-A)**
 
-- **Control Plane** – a mandatory interception layer between users and AI models.
-- **Autonomy Levels (L0–L4)** – explicit limits on AI decision‑making authority.
-- **Policy Engine** – machine‑enforceable rules defining allowed and forbidden actions.
-- **Pre‑ and Post‑Inference Gates** – control points evaluating requests and responses before and after model execution.
-- **AISO (AI System Owner)** – a formally accountable human role responsible for AI system behaviour.
-- **Self‑Attestation** – regular health checks of security components performed by the customer.
-- **Lethal Trifecta** – automatic lowering of autonomy to L2 when untrusted inputs, sensitive data access, and external tools are simultaneously present.
-- **Dynamic Autonomy Ceiling** – automatic step‑down of the autonomy level upon detecting deviations (drift, monitoring failures, etc.).
-- **Kill‑Switch & Incident Control** – mandatory emergency shutdown and incident response mechanisms.
-- **Immutable Audit Logging** – verifiable records of all AI decisions and control actions.
+The architectural and governance protocol series of CAIC. It contains 41 normative protocols (A01–A41).
 
-## Standard Composition
+Version: **3.0**
 
-The full version of the standard includes **26 normative protocols**, structured as:
+**[CAIC-AG — Agent Governance](../CAIC-AG)**
 
-- **16 Governance protocols** (A1–A15, A5a) – autonomy, policies, testing, audit, roles, lifecycle.
-- **6 Technical Control protocols** (A16–A19, A23–A25) – runtime security, MCP gateway, agent control, RAG security, identity & access management, secret & key management, API security.
-- **4 Operational Security protocols** (A20–A22, A26) – observability, continuous monitoring, supply chain integrity, resilience & fault tolerance.
+A standalone protocol series for the governance, control, and security of AI agents and multi-agent systems. It contains 12 normative protocols (AG0–AG11).
 
-## Current Status
+Version: **1.0**
 
-- **Standard Version:** v2.5 (current)
-- **Publication Status:** Public summary available; full specification under commercial license
-- **Certification:** Available for licensees upon request
-- **Domain‑specific policies:** Not included in this public summary
+CAIC-A and CAIC-AG have their own scopes and are versioned independently. They may be used together or separately. Use of CAIC-AG does not require implementation of CAIC-A.
 
-## Licensing & Trademark
+## 6. Licensing & Trademark
 
-**Controlled AI Core™** and **CAIC Standard™** are original works.
+Official normative documents are available for review and study. The requirements, principles, and methods described in CAIC materials may be used freely, including in commercial products and independent implementations.
 
-- Use of this public summary is governed by the terms defined in **LICENSE.md**.
-- Trademark usage is governed by **TRADEMARK.md**.
-- Commercial use, certification, and redistribution of the full specification require explicit written permission from the author.
+Public posting or distribution of the full text of a protocol or its normative section, as well as translations, revised, adapted, or otherwise modified editions of such texts, requires the prior written permission of the rights holder.
 
-## Author
+Controlled AI Core™ and CAIC Standard™ are the full and short names of the same normative system. Use of the official names is governed separately and does not by itself imply official endorsement.
+
+See: [License](LICENSE.md) · [Trademark](TRADEMARK.md) · [Publication Policy](CAIC-PUBLICATION-POLICY.md).
+
+## 7. Author
 
 **Albert Shamin**  [LinkedIn](https://www.linkedin.com/in/albertshamin/)
 
-Independent author and maintainer
+Author and independent maintainer of Controlled AI Core™.
 
-## Disclaimer
+## 8. Disclaimer
 
-The CAIC Standard™ is provided as a governance and architectural standard.  
-It **does not constitute** legal advice, regulatory approval, or a warranty of compliance.
+CAIC documents establish normative and architectural requirements but do not guarantee the absence of vulnerabilities, errors, misuse, or incidents.
 
-Organizations remain fully responsible for the lawful and safe operation of their AI systems.
+The results of applying CAIC requirements depend on the quality of their implementation, technical mechanisms, governance processes, and operating conditions.
 
-## Contact
+Applying these requirements does not by itself constitute automatic compliance with legislation or approval by government authorities or regulators.
 
-For licensing, certification, or access to the full Implementation Specification, please contact the author directly.
+Organizations and individuals remain responsible for the implementation and operation of their AI systems.
 
 ---
 
-© 2026 Albert Shamin. All rights reserved.  
-CAIC Standard™, Controlled AI Core™ – trademarks pending.
+**Official source:**  
+https://github.com/AlbertShamin/controlled-ai-core
+
+© 2026 Albert Shamin. Controlled AI Core™ (CAIC Standard™).
