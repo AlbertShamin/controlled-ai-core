@@ -86,4 +86,4 @@ Rights to reproduce and distribute protected texts are defined in `LICENSE.md`.
 
 The official source and publication status are defined in `CAIC-PUBLICATION-POLICY.md`.
 
-This policy does not replace the license or create additional restrictions on independently applying CAIC requirements and creating independent implementations.
+This policy does not replace the license or create additional restrictions on independently applying CAIC requirements and creating independent implementations!
