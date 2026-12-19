@@ -649,4 +649,3 @@ The Agent Profile is a specialized extension of CAIC Core for AI agents. It is n
 
 Each requirement has a **MUST**/**SHOULD**/**MAY** level. Agent class and additional feature triggers determine requirement applicability; MVC establishes a minimum threshold but does not replace the full set of applicable requirements. AG-Level and Risk Class strengthen requirements in accordance with §7. AG-Extended applies partially to AG-C6 strictly according to the AG-Extended §5 matrix, fully to AG-C7/Class D, and fully to CRITICAL and Regulated High-Assurance deployments regardless of class. Risk acceptance or a GAP does not authorize bypassing mandatory safety controls.
 
-**END OF CAIC-AG0**
