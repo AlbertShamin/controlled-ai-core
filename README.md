@@ -1,6 +1,6 @@
 # Controlled AI Core™ (CAIC Standard™)
 
-**A normative architecture for the governance, control, audit, and security of AI systems, autonomous systems, and AI agents.**
+**A normative architecture for the governance, control, audit, and security of AI systems, autonomous systems, and AI agents!**
 
 ## 1. Purpose
 
